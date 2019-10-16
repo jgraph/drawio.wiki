@@ -14,4 +14,4 @@ View the diagram in fullscreen: https://www.draw.io/?chrome=0&lightbox=1&url=htt
 
 Use the diagram as a template: https://www.draw.io/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
 
-Edit the diagram (wikis not supported): https://www.draw.io/#Hjgraph%2Fdrawio-diagrams%2Fmaster%2Fdiagrams%2Fschema.xml
+Edit the diagram: https://www.draw.io/#Hjgraph%2Fdrawio-diagrams%2Fmaster%2Fdiagrams%2Fschema.xml
