@@ -1,4 +1,4 @@
-To embed diagrams in GitHub markdown, files can be saved as editable .png or .svg files and referenced directly using img tags, eg. `![Alt](images/someimage.png)` with draw.io for GitHub at https://www.draw.io/?mode=github. To read and write files in Wikis, the desktop version from https://get.draw.io must be used due to limitations of the GitHub REST API that does not allow our web app to access wiki repositories.
+To embed diagrams in GitHub markdown, diagrams can be saved as editable .png or .svg images and referenced directly using img tags, eg. `![Alt](images/someimage.png)` with draw.io for GitHub at https://www.draw.io/?mode=github. To read and write files in Wikis, the desktop version from https://get.draw.io must be used due to limitations of the GitHub REST API that does not allow our web app to access wiki repositories.
 
 Here is an example:
 
