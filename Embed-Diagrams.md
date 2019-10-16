@@ -8,7 +8,7 @@ Here is an example bitmap image:
 
 ![Database Schema](images/schema.png)
 
-Use the diagram as an images: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
+Use the diagram as an image: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
 
 View the diagram in fullscreen: https://www.draw.io/?chrome=0&lightbox=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png%3Ft%3D0
 
