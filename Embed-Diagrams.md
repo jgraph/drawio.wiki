@@ -8,10 +8,7 @@ Here is an example bitmap image:
 
 ![Database Schema](images/schema.png)
 
-Link to the images from anywhere, eg. https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png.
-
-Use the diagram data embedded in the image for a fullscreen view, eg. [Lightbox](https://www.draw.io/?chrome=0&lightbox=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png%3Ft%3D0).
-
-Or use the diagram data in the image as a template, eg. [Click here](https://www.draw.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png%3Ft%3D0) to edit this image in a browser (t=0 is used to bypass possible caches).
-
-With diagrams in normal repositories, direct editing is also possible, eg. https://www.draw.io/#Uhttps%3A%2F%2Fjgraph.github.io%2Fdrawio-diagrams%2Fdiagrams%2Fschema.xml.
+Link to use the diagram as an images: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
+Link to view the diagram in fullscreen: https://www.draw.io/?chrome=0&lightbox=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png%3Ft%3D0
+Link to use the diagram as a template: https://www.draw.io/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
+Link to for direct editing (no wiki only): https://www.draw.io/#Hjgraph%2Fdrawio-diagrams%2Fmaster%2Fdiagrams%2Fschema.xml
