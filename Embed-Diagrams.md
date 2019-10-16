@@ -10,7 +10,7 @@ Here is an example bitmap image:
 
 View the diagram as an image: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
 
-View the diagram in fullscreen: https://www.draw.io/?chrome=0&lightbox=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png%3Ft%3D0
+View the diagram in fullscreen: https://www.draw.io/?lightbox=1#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
 
 Use the diagram as a template: https://www.draw.io/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
 
