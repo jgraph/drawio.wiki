@@ -1,4 +1,4 @@
-Developing with draw.io
+### Developing with draw.io
 
 [[Building|building]]
 
@@ -7,3 +7,7 @@ Developing with draw.io
 [[Translations|translations]]
 
 [[Embed Diagrams]]
+
+### Using draw.io
+
+[[Getting Support]]
