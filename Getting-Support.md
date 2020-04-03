@@ -2,7 +2,7 @@
 
 ### Getting support for using diagrams.net
 
-If you using app.diagrams.net as an end-user and need support, we ask that you follow this process:
+If you are using app.diagrams.net as an end-user and need support, we ask that you follow this process:
 
 * Firstly, look through all of the [[self-help resources]].
 * If you cannot find an answer to your question or problem, you can post a new question to our [Google Group](https://groups.google.com/forum/#!forum/drawio). The pinned post at the top of the Group explains how you can post without having a Google account.
