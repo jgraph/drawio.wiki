@@ -31,4 +31,4 @@ You will find the core diagrams.net development team providing your support with
 
 ### Other third-party integrations
 
-Other integrations that we do not author are listed on the [integrations page](http://localhost:4000/integrations.html#other-third-party-integrations).
+Other integrations that we do not author are listed on the [integrations page](https://www.diagrams.net/integrations.html#other-third-party-integrations).
