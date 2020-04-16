@@ -25,7 +25,9 @@ Google [Docs](https://docsaddon.draw.io/), [Sheets](https://sheetsaddon.draw.io/
 
 ### Support for Atlassian integrations, Confluence, Jira and Trello
 
-[//Seibert/Media](https://seibert-media.com/) are the vendor for the Atlassian draw.io integrations. You can find their dedicated web site at [drawio-app.com](https://drawio-app.com/).
+[//Seibert/Media](https://seibert-media.com/) are the vendor for the Atlassian draw.io integrations. You can find their dedicated support site at [drawio-app.com](https://drawio-app.com/support/).
+
+If you have a technical support issue for draw.io for Confluence or Jira, the best place is their [service desk](https://drawio.atlassian.net/servicedesk/customer/portal/14/group/15/create/49).
 
 You will find the core diagrams.net development team providing your support within Atlassian, that is how we finance the project, but please understand theirs is a commercial implementation of this open source project and they are not responsible for anything outside of the Atlassian ecosystem.
 
