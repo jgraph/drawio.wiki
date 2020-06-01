@@ -14,4 +14,4 @@ View the diagram in fullscreen: https://www.draw.io/?lightbox=1#Uhttps%3A%2F%2Fr
 
 Use the diagram as a template: https://www.draw.io/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
 
-Edit the diagram: https://www.draw.io/#Hitdelsat%snbcBNES110%2Fdevelop%2Fdocs%2snbc.png (normal repository entry used, login required)
+Edit the diagram: https://www.draw.io/#Hjgraph%2Fdrawio-diagrams%2Fmaster%2Fdiagrams%2Fschema.xml (normal repository entry used, login required)
