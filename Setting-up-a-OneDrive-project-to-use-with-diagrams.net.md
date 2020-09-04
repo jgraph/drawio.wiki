@@ -1,0 +1,1 @@
+A OneDrive project integration is created and configured on the [Azure cloud portal](https://portal.azure.com).
