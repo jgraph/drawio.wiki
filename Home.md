@@ -2,6 +2,8 @@
 
 [[Building|building]]
 
+[[Deploying|deploying]]
+
 [[Translations|translations]]
 
 [[Embed Diagrams]]
