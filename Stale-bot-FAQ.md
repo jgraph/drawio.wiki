@@ -1,6 +1,6 @@
 ### What is it?
 
-It's a bot that closes issues that issues after a certain time period, usually 100 days (*subject to change*). First the bot marks the issue as "wontfix", then closes after 2 more days if that tag is not removed.
+It's a bot that closes issues after a certain time period, usually 100 days (*subject to change*). First the bot marks the issue as "wontfix", then closes after 2 more days if that tag is not removed.
 
 ### Why is it installed?
 
