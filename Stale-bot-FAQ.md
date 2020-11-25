@@ -4,7 +4,7 @@ It's a bot that closes issues after a certain time period, usually 100 days (*su
 
 ### Why is it installed?
 
-We receive many more issues then we can sensibly process. We perform a 10 second scan of new issues to check for important bugs in current releases, but after that we generally leave ticket to see how many interest it has or how much users*time it is costing.
+We receive many more issues then we can sensibly process. We perform a 10 second scan of new issues to check for important bugs in current releases, but after that we generally leave tickets to see how much interest it has or how much users*time it is costing.
 
 Even then, a good proportion of tickets reach a point where 100 days has passed without activity, the stale bot will then start processing it.
 
