@@ -2,11 +2,11 @@ To embed diagrams in GitHub markdown, diagrams can be saved as editable .png or 
 
 Here is an example vector image:
 
-![Database Schema](images/schema.svg)
+![Database Schema](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1LLvSgi4Sdu3wvbCGQEA7hz5lA_FcI9a8)
 
 Here is an example bitmap image:
 
-![Database Schema](images/schema.png)
+![Database Schema](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1LLvSgi4Sdu3wvbCGQEA7hz5lA_FcI9a8)
 
 View the diagram as an image: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
 
