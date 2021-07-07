@@ -24,7 +24,7 @@ Google [Docs](https://docsaddon.draw.io/), [Sheets](https://sheetsaddon.draw.io/
 
 ### Support for Atlassian integrations, Confluence, Jira and Trello
 
-The draw.io integrations to Confluence and Jira are a separate commercial venture under our draw.io brand product. Please contact your Confluence or Jira administrator for detail of your support entitlement.
+The draw.io integrations to Confluence and Jira are a separate commercial venture under our draw.io brand product. Please contact your Confluence or Jira administrator for details of your support entitlement.
 
 ### Other third-party integrations
 
