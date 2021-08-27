@@ -12,6 +12,8 @@ Bug reports or feature requests:
 
 * [Github project issues](https://github.com/jgraph/drawio/issues).
 
+If you are a customer you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net).
+
 ### Integrations/versions we author and actively support
 
 The integrations from the online version at app.diagrams.net: Google Drive (GSuite), OneDrive (Sharepoint), Dropbox, Github and Gitlab.
