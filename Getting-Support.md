@@ -1,6 +1,6 @@
 ## Getting Support
 
-### Getting support for using diagrams.net
+### Getting support for using draw.io and diagrams.net
 
 General discussion/questions (search these first before posting):
 
