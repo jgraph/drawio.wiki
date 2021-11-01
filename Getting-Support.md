@@ -12,7 +12,7 @@ Bug reports or feature requests:
 
 * [Github project issues](https://github.com/jgraph/drawio/issues).
 
-For products that we author, you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net).
+If you are a paying customer you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net).
 
 ### Integrations/versions we author and actively support
 
