@@ -10,7 +10,11 @@ General discussion/questions (search these first before posting):
 
 Bug reports or feature requests:
 
-* [Github project issues](https://github.com/jgraph/drawio/issues).
+* [draw.io project issues](https://github.com/jgraph/drawio/issues).
+
+Legal, security, privacy, compliance issues:
+
+* [Legal project issues](https://github.com/jgraph/security-privacy-legal/issues).
 
 If you are a paying customer you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net).
 
