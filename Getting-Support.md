@@ -6,7 +6,6 @@ General discussion/questions (search these first before posting):
 
 * [Google Group](https://groups.google.com/forum/#!forum/drawio).
 * [Github project discussion](https://github.com/jgraph/drawio/discussions).
-* [Discord server](https://discord.gg/7532ynTeuv).
 
 Bug reports or feature requests:
 
