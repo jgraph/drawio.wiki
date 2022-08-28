@@ -15,7 +15,7 @@ Legal, security, privacy, compliance issues:
 
 * [Legal project issues](https://github.com/jgraph/security-privacy-legal/issues).
 
-If you are a paying customer you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net).
+If you have any issue involving sensitive data which cannot be posted online you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net). Any requests that have no privacy requirement will be directed to this page.
 
 ### Integrations/versions we author and actively support
 
