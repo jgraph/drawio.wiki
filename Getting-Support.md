@@ -19,6 +19,8 @@ If you have any issue involving sensitive data which cannot be posted online you
 
 There is no paid support options for using or developing with this project.
 
+Do not email us saying "but we couldn't find the answer we were looking for in the resources". You are not entitled to an answer, this is a free, open source project.
+
 ### Integrations/versions we author and actively support
 
 The integrations from the online version at app.diagrams.net: Google Drive (GSuite), OneDrive (Sharepoint), Dropbox, Github and Gitlab.
