@@ -17,6 +17,8 @@ Legal, security, privacy, compliance issues:
 
 If you have any issue involving sensitive data which cannot be posted online you can file a support ticket at our [desk](https://drawio.atlassian.net/servicedesk/customer/portal/16) or by emailing [support@diagrams.net](mailto:support@diagrams.net). Any requests that have no privacy requirement will be directed to this page.
 
+There is no paid support options for using or developing with this project.
+
 ### Integrations/versions we author and actively support
 
 The integrations from the online version at app.diagrams.net: Google Drive (GSuite), OneDrive (Sharepoint), Dropbox, Github and Gitlab.
