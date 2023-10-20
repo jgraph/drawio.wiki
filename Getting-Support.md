@@ -1,9 +1,5 @@
 ## Getting Support
 
-### Support for Atlassian integrations, Confluence, Jira and Trello
-
-The [draw.io integrations to Confluence and Jira](https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-whiteboards?hosting=cloud&tab=support) are a separate commercial venture under our draw.io brand product.
-
 ### Getting support for using app.diagrams.net
 
 This includes all the storage integrations at app.diagrams.net, Google [Docs](https://docsaddon.draw.io/), [Sheets](https://sheetsaddon.draw.io/), [Slides](https://slidesaddon.draw.io/) and the [Office 365 app](https://office.draw.io/) integrations.
@@ -20,6 +16,10 @@ Additional searchable resources:
 
 * [Google Group](https://groups.google.com/forum/#!forum/drawio).
 * [Web site search](https://www.diagrams.net/search).
+
+### Support for Atlassian integrations, Confluence, Jira and Trello
+
+The [draw.io integrations to Confluence and Jira](https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-whiteboards?hosting=cloud&tab=support) are a separate commercial venture under our draw.io brand product.
 
 ### Other third-party integrations
 
