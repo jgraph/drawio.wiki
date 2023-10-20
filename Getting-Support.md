@@ -2,7 +2,7 @@
 
 ### Support for Atlassian integrations, Confluence, Jira and Trello
 
-The draw.io integrations to Confluence and Jira are a separate commercial venture under our draw.io brand product. Tickets can be filed at our [support portal](https://drawio.atlassian.net/servicedesk/customer/portal/14).
+The [draw.io integrations to Confluence and Jira](https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-whiteboards?hosting=cloud&tab=support) are a separate commercial venture under our draw.io brand product.
 
 ### Getting support for using app.diagrams.net
 
