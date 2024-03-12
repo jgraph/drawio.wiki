@@ -19,3 +19,7 @@ Your bug or feature request may have been closed by the stale bot if it had been
 ### Why don't you think my ticket is valid?
 
 The stale bot does not determine whether an issue is valid or not. The bot simply closes issues that have been inactive for a certain period of time in order to keep the issue tracker clean and relevant. If you believe that your issue is still valid and relevant, you can prevent it from being closed by updating it with relevant information or adding a comment to indicate that the issue is still relevant.
+
+### I don't like stale bots, you are lazy to have them, you are stopping discussion on the subject.
+
+The arguments against stale bots centre on stale bots locking issues and preventing further discussion. Our stale bot does not lock issues. Ultimately, it's our project, we will run it the way we wish to run it. You are welcome to run a clone of this project without a stale bot.
