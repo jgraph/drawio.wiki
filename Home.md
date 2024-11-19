@@ -1,7 +1,5 @@
 ### Developing with draw.io
 
-[[Building|building]]
-
 [[Deploying|deploying]]
 
 [[Translations|translations]]
