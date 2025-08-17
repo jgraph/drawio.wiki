@@ -15,7 +15,7 @@ This includes all the storage integrations at app.diagrams.net, Google [Docs](ht
 Additional searchable resources:
 
 * [Google Group](https://groups.google.com/forum/#!forum/drawio).
-* [Web site search](https://www.diagrams.net/search).
+* [Web site search](https://www.drawio.com/search).
 
 ### Support for Atlassian integrations, Confluence, Jira and Trello
 
