@@ -6,7 +6,7 @@ The stale bot is an automated tool that monitors GitHub issues and pull requests
 
 The stale bot is installed to help keep the issue tracker clean and relevant. Issues that have not been updated for a long period of time may no longer be relevant or actionable, so the bot helps to ensure that the issue tracker is not cluttered with old or outdated issues.
 
-Even then, a good proportion of tickets reach a point where a year has passed without activity, the stale bot will then start processing it.
+The [workflow](https://github.com/jgraph/drawio/blob/dev/.github/workflows/stale.yml) runs daily. An issue or pull request with no activity for 100 days is marked stale (label `wontfix`) with a comment, and closed 15 days later (label `declined`) unless there is new activity. Both labels are applied automatically and do not mean that anyone reviewed the issue. Issues the maintainers label `notstale` are never marked.
 
 ### Can I stop it being closed?
 

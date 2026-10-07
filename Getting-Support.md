@@ -1,26 +1,35 @@
-## Getting Support
+Where to ask a question or report a problem depends on which draw.io product you use. Before you post, search the [user docs](https://www.drawio.com/docs/) and the existing issues and discussions.
 
-### Getting support for using app.diagrams.net
+## The web app and the code in this repository
 
-This includes all the storage integrations at app.diagrams.net, Google [Docs](https://docsaddon.draw.io/), [Sheets](https://sheetsaddon.draw.io/), [Slides](https://slidesaddon.draw.io/) and the [Office 365 app](https://office.draw.io/) integrations.
+This covers [app.diagrams.net](https://app.diagrams.net), its storage integrations, the [Google Workspace add-ons](https://www.drawio.com/docs/integrations/google/google-docs-diagrams/), the [Microsoft Office add-in](https://www.drawio.com/docs/integrations/microsoft/microsoft-office-diagrams/), self-hosted instances and the source code.
 
-* [General questions and discussion](https://github.com/jgraph/drawio/discussions).
-* [Bug reports or feature requests](https://github.com/jgraph/drawio/issues).
+- Questions and discussion: [jgraph/drawio discussions](https://github.com/jgraph/drawio/discussions)
+- Bug reports and feature requests: [jgraph/drawio issues](https://github.com/jgraph/drawio/issues) — see [Contributing](Contributing) for what makes a report actionable
+- Security vulnerabilities: [report privately](https://github.com/jgraph/drawio/security/advisories/new), never in a public issue — see [Security](Security)
 
-### Getting support for using draw.io desktop
+## draw.io Desktop
 
-* [General questions and discussion](https://github.com/jgraph/drawio-desktop/discussions).
-* [Bug reports or feature requests](https://github.com/jgraph/drawio-desktop/issues).
+- Questions and discussion: [jgraph/drawio-desktop discussions](https://github.com/jgraph/drawio-desktop/discussions)
+- Bug reports and feature requests: [jgraph/drawio-desktop issues](https://github.com/jgraph/drawio-desktop/issues)
 
-Additional searchable resources:
+Problems that also happen in the web app belong in jgraph/drawio.
 
-* [Google Group](https://groups.google.com/forum/#!forum/drawio).
-* [Web site search](https://www.drawio.com/search).
+## Confluence and Jira
 
-### Support for Atlassian integrations, Confluence, Jira and Trello
+The [draw.io apps for Confluence and Jira](https://www.drawio.com/docs/integrations/atlassian/) are a separate commercial product. Get support through the [Atlassian Marketplace listing](https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-whiteboards?hosting=cloud&tab=support), not here.
 
-The [draw.io integrations to Confluence and Jira](https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-whiteboards?hosting=cloud&tab=support) are a separate commercial venture under our draw.io brand product.
+## Other integrations
 
-### Other third-party integrations
+Integrations that draw.io does not develop are listed on the [integrations page](https://www.drawio.com/docs/integrations/). Contact their authors for support.
 
-Other integrations that we do not author are listed on the [integrations page](https://www.diagrams.net/integrations.html#other-third-party-integrations).
+## Other searchable resources
+
+- [drawio.com search](https://www.drawio.com/search/)
+- [Google Group archive](https://groups.google.com/forum/#!forum/drawio)
+
+## See also
+
+- [Contributing](Contributing)
+- [FAQ](FAQ)
+- [Stale bot FAQ](Stale-bot-FAQ)

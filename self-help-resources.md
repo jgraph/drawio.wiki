@@ -1,1 +1,0 @@
-No self help resources?
